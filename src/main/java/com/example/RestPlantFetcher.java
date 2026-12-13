@@ -22,7 +22,6 @@ import java.util.regex.Pattern;
 
 public class RestPlantFetcher implements PlantFetcher {
 
-    // Ha a böngészőben más cím működik, itt írd át!
     private static final String API_URL = "http://localhost:8000/api/herbs";
 
     private static final Pattern ID = Pattern.compile("\"id\"\\s*:\\s*(\\d+)");
@@ -56,7 +55,6 @@ public class RestPlantFetcher implements PlantFetcher {
         }
     }
 
-    // A lista legkülső objektumait olvassa be, a beágyazottakat kihagyja.
     private List<Plant> parse(String json) {
         List<Plant> plants = new ArrayList<>();
         int arrayStart = json.indexOf('[');
